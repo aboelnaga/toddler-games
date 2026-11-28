@@ -21,6 +21,7 @@ These are project values, not preferences. Breaking one needs the owner's explic
 6. **No text the toddler has to read inside games.** Parent screens (gate, settings, about) can have text. Games use pictures, sound and voice.
 7. **No timers, scores, streaks, levels or unlocks.** Every game is a toy that is the same on day one as on day fifty.
 8. **No in-app purchases, accounts, notifications or external links.** Settings sits behind the parent gate.
+9. **Living things are real photographs; everything else is drawn.** Animals appear as photo stickers (white border, soft shadow) with real sounds and short real video clips. Objects, scenes and UI are bold flat vector drawings. The fox mascot is the one drawn exception. No AI-generated "photos" of animals, and no photos or videos of real people. Every photo, clip and sound has its source and licence in `CREDITS.md`. See brief §6.
 
 ## Tech stack
 
@@ -42,6 +43,8 @@ These are project values, not preferences. Breaking one needs the owner's explic
 - Signals go up, calls go down. Children emit signals; parents call methods on children.
 - Use `Tween` (`create_tween()`) for code-driven motion and `AnimationPlayer` for authored character animation. Never animate by hand in `_process` when a tween fits.
 - Use `CPUParticles2D` (not `GPUParticles2D`) so effects work the same on every device.
+- Video: Ogg Theora (`.ogv`) through `VideoStreamPlayer` only, 480 px tall, 2–3 s, no music in the audio track. Photo stickers get gentle motion only (at most about 10% squash); strong distortion is for drawn things.
+- Shared animal media lives in `media/animals/<id>/` (`sticker.webp`, `clip.ogv`, `sound.ogg`) so every game uses the same animals.
 
 ## Touch handling for toddlers
 
