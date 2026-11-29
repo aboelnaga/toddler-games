@@ -1,5 +1,7 @@
 # Toddler Mini-Games
 
+> **Archived (2026-11-29).** This Flutter version is no longer developed. The app is being rebuilt in Godot in the `toddler-games-godot` repo. This repo is kept read-only for reference.
+
 Bilingual (Egyptian Arabic + English), fully offline, zero-data-collection mini-games for children aged 2+.
 
 - [Product Requirements](docs/superpowers/specs/2026-05-11-toddler-mini-games-prd.md)

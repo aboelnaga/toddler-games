@@ -1,5 +1,7 @@
 # Project Conventions for AI Assistants
 
+> **Archived (2026-11-29).** This Flutter version is no longer developed. The app is being rebuilt in Godot in the `toddler-games-godot` repo. This repo is kept read-only for reference. Do not add features or fixes here.
+
 This file is read automatically by Claude Code (and by Codex CLI / Cursor via the symlinked `AGENTS.md` / `.cursorrules`).
 
 ## What this project is
